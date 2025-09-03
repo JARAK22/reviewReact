@@ -1,0 +1,66 @@
+body {  
+  display: flex;
+  justify-content: center;
+}
+
+.login-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 300px;
+  height: 400px;
+  background: #cccdce;
+  border-radius: 20px;
+  padding: 20px;
+}
+
+.login-container form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+}
+
+.login-container label {
+  margin-bottom: 10px;
+}
+
+.login-container input {
+  margin-bottom: 20px;
+  padding: 10px;
+  border-radius: 10px;
+  border: none;
+  background: #27577e;
+}
+
+.login-container input:hover {
+  background: #6d9bc0;
+}
+
+.login-container button {
+  padding: 10px;
+  border-radius: 10px;
+  background: #a2b8ca;
+}
+
+.login-container button:hover {
+  background: #27577e;
+}
+
+.home-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 300px;
+  height: 300px;
+  background: #cccdce;
+  border-radius: 20px;
+  padding: 20px;
+}
+
+.home-container h1 {
+  margin-bottom: 20px;
+}
